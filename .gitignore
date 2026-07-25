@@ -41,6 +41,17 @@ build/Release
 node_modules/
 jspm_packages/
 
+# Hardhat
+artifacts/
+cache/
+coverage/
+ignition/deployments/
+
+# Local editor and OS state
+.DS_Store
+.idea/
+.vscode/
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
@@ -69,6 +80,7 @@ web_modules/
 .env
 .env.*
 !.env.example
+ignition/parameters/arc-testnet.json
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache

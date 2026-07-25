@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "allowEOATargets": false,
+  "allowedTargets": ["0x1111111111111111111111111111111111111111"],
+  "blockedTargets": [],
+  "allowedSelectors": {
+    "0x1111111111111111111111111111111111111111": ["0x095ea7b3"]
+  },
+  "maxNativeValue": "0",
+  "approval": {
+    "mode": "bounded",
+    "maxAmount": "1000000",
+    "allowedSpenders": ["0x2222222222222222222222222222222222222222"],
+    "allowedOperators": []
+  }
+}

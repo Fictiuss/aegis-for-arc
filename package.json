@@ -1,0 +1,37 @@
+{
+  "name": "aegis-for-arc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pre-execution security attestations for autonomous agents on Arc.",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test nodejs",
+    "coverage": "hardhat test --coverage",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "verify": "npm run format && npm run typecheck && npm run build && npm test",
+    "demo": "node --import tsx scripts/demo-policy.ts",
+    "policy:hash": "node --import tsx scripts/hash-policy.ts"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "dotenv": "17.4.2",
+    "viem": "2.55.8",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "5.0.7",
+    "@types/node": "26.1.1",
+    "hardhat": "3.11.1",
+    "prettier": "3.9.6",
+    "prettier-plugin-solidity": "2.3.1",
+    "solc": "0.8.30",
+    "tsx": "4.23.1",
+    "typescript": "7.0.2"
+  }
+}
