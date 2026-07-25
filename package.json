@@ -30,7 +30,7 @@
     "hardhat": "3.11.1",
     "prettier": "3.9.6",
     "prettier-plugin-solidity": "2.3.1",
-    "solc": "0.8.30",
+    "solc": "0.8.36",
     "tsx": "4.23.1",
     "typescript": "7.0.2"
   }
