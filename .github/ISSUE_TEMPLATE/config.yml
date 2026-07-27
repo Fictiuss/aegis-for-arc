@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Fictiuss/aegis-for-arc/blob/main/SECURITY.md
+    about: Read the private disclosure instructions before reporting a vulnerability.
+  - name: Support
+    url: https://github.com/Fictiuss/aegis-for-arc/blob/main/SUPPORT.md
+    about: Read the support policy before requesting help.
